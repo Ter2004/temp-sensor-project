@@ -1,0 +1,4 @@
+node_modules
+temperature.log
+rabbit_data
+.DS_Store
